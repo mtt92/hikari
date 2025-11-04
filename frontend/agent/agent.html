@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleep Quality Self-Audit - Hikari Agent</title>
+    <link rel="stylesheet" href="agent.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="agent-avatar">
+                <svg class="agent-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="agentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="white" opacity="0.9"/>
+                    <circle cx="50" cy="50" r="40" fill="url(#agentGradient)"/>
+                    <circle cx="38" cy="42" r="4" fill="white"/>
+                    <circle cx="62" cy="42" r="4" fill="white"/>
+                    <path d="M 35 60 Q 50 70 65 60" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <circle cx="50" cy="25" r="8" fill="white" opacity="0.3"/>
+                    <circle cx="25" cy="35" r="5" fill="white" opacity="0.2"/>
+                    <circle cx="75" cy="35" r="5" fill="white" opacity="0.2"/>
+                </svg>
+            </div>
+            <h1>Hikari Agent</h1>
+            <p class="subtitle">Let's assess your sleep quality together</p>
+        </header>
+
+        <!-- Conversation Container -->
+        <div id="conversationContainer" class="conversation-container">
+            <!-- Introduction Message -->
+            <div class="agent-message intro-message">
+                <div class="agent-avatar-small">
+                    <svg class="agent-icon-small" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="40" fill="url(#agentGradient)"/>
+                        <circle cx="38" cy="42" r="4" fill="white"/>
+                        <circle cx="62" cy="42" r="4" fill="white"/>
+                        <path d="M 35 60 Q 50 70 65 60" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="message-bubble">
+                    <p>Hi! I'm Hikari, your health optimization agent. 🌙</p>
+                    <p>I'd like to understand your current sleep habits better. I'll ask you 5 questions about your sleep quality. Please rate yourself honestly from 1 to 5 for each one.</p>
+                    <p>Ready? Let's begin!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Typing Indicator (hidden by default) -->
+        <div id="typingIndicator" class="agent-message typing-indicator" style="display: none;">
+            <div class="agent-avatar-small">
+                <svg class="agent-icon-small" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="40" fill="url(#agentGradient)"/>
+                    <circle cx="38" cy="42" r="4" fill="white"/>
+                    <circle cx="62" cy="42" r="4" fill="white"/>
+                    <path d="M 35 60 Q 50 70 65 60" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <div class="message-bubble typing-bubble">
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+
+
+        <footer>
+            <p>Consistency over perfection. Track your progress weekly.</p>
+        </footer>
+    </div>
+
+    <script src="agent.js"></script>
+</body>
+</html>
+

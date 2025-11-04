@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Hikari Agent</title>
+    <!-- Global components library -->
+    <link rel="stylesheet" href="../components.css">
+    <!-- Dashboard specific styles -->
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="nav-content">
+            <div class="nav-logo">
+                <img src="../logo.jpg" alt="Hikari Logo" class="logo-icon">
+                <span class="logo-text">Hikari</span>
+            </div>
+            <div class="nav-links">
+                <a href="dashboard.html" class="nav-link active">Dashboard</a>
+                <a href="../index.html" class="nav-link">Assessments</a>
+                <a href="#" class="nav-link">Calendar</a>
+                <a href="#" class="nav-link">Settings</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Welcome Header -->
+        <header class="welcome-header">
+            <div>
+                <h1 class="welcome-title">Welcome back! 👋</h1>
+                <p class="welcome-subtitle">Here's your health optimization overview</p>
+            </div>
+            <button class="btn-primary" onclick="window.location.href='../index.html'">
+                <span>+ New Assessment</span>
+            </button>
+        </header>
+
+        <!-- Metrics Grid -->
+        <section class="metrics-grid">
+            <div class="metric-card">
+                <div class="metric-icon">😴</div>
+                <div class="metric-content">
+                    <h3 class="metric-title">Sleep Quality</h3>
+                    <div class="metric-score">
+                        <span class="score-value">18</span>
+                        <span class="score-max">/25</span>
+                    </div>
+                    <div class="metric-trend positive">
+                        <span class="trend-icon">↗</span>
+                        <span class="trend-value">+3</span>
+                        <span class="trend-label">vs last week</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-icon">⚡</div>
+                <div class="metric-content">
+                    <h3 class="metric-title">Energy Levels</h3>
+                    <div class="metric-score">
+                        <span class="score-value">22</span>
+                        <span class="score-max">/25</span>
+                    </div>
+                    <div class="metric-trend negative">
+                        <span class="trend-icon">↘</span>
+                        <span class="trend-value">-1</span>
+                        <span class="trend-label">vs last week</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-icon">🔥</div>
+                <div class="metric-content">
+                    <h3 class="metric-title">Consistency</h3>
+                    <div class="metric-score">
+                        <span class="score-value">78</span>
+                        <span class="score-max">%</span>
+                    </div>
+                    <div class="metric-trend positive">
+                        <span class="trend-icon">↗</span>
+                        <span class="trend-value">+12%</span>
+                        <span class="trend-label">vs last week</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-icon">🎯</div>
+                <div class="metric-content">
+                    <h3 class="metric-title">Weekly Streak</h3>
+                    <div class="metric-score">
+                        <span class="score-value">12</span>
+                        <span class="score-max">days</span>
+                    </div>
+                    <div class="metric-trend positive">
+                        <span class="trend-icon">🔥</span>
+                        <span class="trend-value">Best yet!</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content Grid -->
+        <div class="content-grid">
+            <!-- Left Column -->
+            <div class="left-column">
+                <!-- Today's Actions -->
+                <section class="card">
+                    <h2 class="card-title">Today's Actions 🎯</h2>
+                    <div class="actions-list">
+                        <div class="action-item completed">
+                            <div class="action-checkbox">
+                                <svg class="check-icon" viewBox="0 0 24 24">
+                                    <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" fill="none" />
+                                </svg>
+                            </div>
+                            <div class="action-content">
+                                <div class="action-title">Morning light exposure</div>
+                                <div class="action-time">07:30 AM</div>
+                            </div>
+                            <div class="action-badge">✓</div>
+                        </div>
+
+                        <div class="action-item completed">
+                            <div class="action-checkbox">
+                                <svg class="check-icon" viewBox="0 0 24 24">
+                                    <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" fill="none" />
+                                </svg>
+                            </div>
+                            <div class="action-content">
+                                <div class="action-title">First meal (protein-rich)</div>
+                                <div class="action-time">09:00 AM</div>
+                            </div>
+                            <div class="action-badge">✓</div>
+                        </div>
+
+                        <div class="action-item pending">
+                            <div class="action-checkbox"></div>
+                            <div class="action-content">
+                                <div class="action-title">Dim lights (wind-down)</div>
+                                <div class="action-time">21:00 PM</div>
+                            </div>
+                            <div class="action-badge">⏳</div>
+                        </div>
+
+                        <div class="action-item pending">
+                            <div class="action-checkbox"></div>
+                            <div class="action-content">
+                                <div class="action-title">Evening wind-down routine</div>
+                                <div class="action-time">22:00 PM</div>
+                            </div>
+                            <div class="action-badge">⏳</div>
+                        </div>
+
+                        <div class="action-item pending">
+                            <div class="action-checkbox"></div>
+                            <div class="action-content">
+                                <div class="action-title">Bedtime (consistent schedule)</div>
+                                <div class="action-time">23:00 PM</div>
+                            </div>
+                            <div class="action-badge">😴</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Weekly Progress Chart -->
+                <section class="card">
+                    <h2 class="card-title">This Week's Progress 📊</h2>
+                    <div class="chart-container">
+                        <svg viewBox="0 0 300 150" class="progress-chart">
+                            <defs>
+                                <linearGradient id="chartGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#667eea;stop-opacity:0.4" />
+                                    <stop offset="100%" style="stop-color:#667eea;stop-opacity:0.05" />
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Grid lines -->
+                            <line x1="0" y1="30" x2="300" y2="30" stroke="#e5e7eb" stroke-width="1" />
+                            <line x1="0" y1="60" x2="300" y2="60" stroke="#e5e7eb" stroke-width="1" />
+                            <line x1="0" y1="90" x2="300" y2="90" stroke="#e5e7eb" stroke-width="1" />
+                            <line x1="0" y1="120" x2="300" y2="120" stroke="#e5e7eb" stroke-width="1" />
+
+                            <!-- Trend line -->
+                            <polyline fill="none" stroke="#667eea" stroke-width="3" stroke-linecap="round"
+                                points="0,90 50,80 100,70 150,75 200,60 250,55 300,50" />
+
+                            <!-- Area fill -->
+                            <polygon fill="url(#chartGradient)"
+                                points="0,90 50,80 100,70 150,75 200,60 250,55 300,50 300,150 0,150" />
+
+                            <!-- Data points -->
+                            <circle cx="0" cy="90" r="5" fill="#667eea" opacity="0.8" />
+                            <circle cx="50" cy="80" r="5" fill="#667eea" opacity="0.8" />
+                            <circle cx="100" cy="70" r="5" fill="#667eea" opacity="0.8" />
+                            <circle cx="150" cy="75" r="5" fill="#667eea" opacity="0.8" />
+                            <circle cx="200" cy="60" r="5" fill="#667eea" opacity="0.8" />
+                            <circle cx="250" cy="55" r="5" fill="#667eea" opacity="0.8" />
+                            <circle cx="300" cy="50" r="5" fill="#667eea" />
+                        </svg>
+                        <div class="chart-labels">
+                            <span>Mon</span>
+                            <span>Tue</span>
+                            <span>Wed</span>
+                            <span>Thu</span>
+                            <span>Fri</span>
+                            <span>Sat</span>
+                            <span>Sun</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column -->
+            <div class="right-column">
+                <!-- Consistency Score Ring -->
+                <section class="card text-center">
+                    <h2 class="card-title">Consistency Score</h2>
+                    <div class="progress-ring-container">
+                        <svg class="progress-ring-svg" viewBox="0 0 120 120">
+                            <defs>
+                                <linearGradient id="progressGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#667eea" />
+                                    <stop offset="100%" style="stop-color:#764ba2" />
+                                </linearGradient>
+                            </defs>
+                            <circle class="progress-bg" cx="60" cy="60" r="52" />
+                            <circle class="progress-bar" cx="60" cy="60" r="52" style="--progress: 78" />
+                        </svg>
+                        <div class="progress-content">
+                            <div class="progress-value">78%</div>
+                            <div class="progress-label">Complete</div>
+                        </div>
+                    </div>
+                    <p class="consistency-text">You're doing great! Keep it up 🔥</p>
+                </section>
+
+                <!-- Quick Stats -->
+                <section class="card">
+                    <h2 class="card-title">Quick Stats 📈</h2>
+                    <div class="stats-list">
+                        <div class="stat-item">
+                            <span class="stat-label">Total Assessments</span>
+                            <span class="stat-value">8</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Avg Sleep Score</span>
+                            <span class="stat-value">19/25</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Best Streak</span>
+                            <span class="stat-value">12 days</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Actions Completed</span>
+                            <span class="stat-value">47/60</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- AI Insight -->
+                <section class="card insight-card">
+                    <div class="insight-icon">💡</div>
+                    <h3 class="insight-title">AI Insight</h3>
+                    <p class="insight-text">
+                        Your sleep quality improved 17% this week! Your morning light exposure is paying off.
+                        Consider moving your last meal 30 minutes earlier for even better results.
+                    </p>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard JavaScript -->
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

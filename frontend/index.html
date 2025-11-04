@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hikari Agent - Health Assessments</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.9" />
+                        <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.7" />
+                    </linearGradient>
+                </defs>
+                <circle cx="50" cy="50" r="45" fill="url(#logoGradient)"/>
+                <circle cx="50" cy="50" r="40" fill="white"/>
+                <circle cx="38" cy="42" r="4" fill="#667eea"/>
+                <circle cx="62" cy="42" r="4" fill="#667eea"/>
+                <path d="M 35 60 Q 50 70 65 60" stroke="#667eea" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <circle cx="50" cy="25" r="8" fill="#667eea" opacity="0.3"/>
+            </svg>
+        </div>
+        
+        <h1>Hikari Agent</h1>
+        <p class="subtitle">Your AI-powered health optimization companion</p>
+
+        <!-- Agent Prompt -->
+        <div class="agent-prompt" id="agentPrompt">
+            <div class="agent-avatar">
+                <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="avatarGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="30" cy="30" r="28" fill="url(#avatarGradient)"/>
+                    <circle cx="30" cy="30" r="24" fill="white"/>
+                    <circle cx="22" cy="26" r="2.5" fill="#667eea"/>
+                    <circle cx="38" cy="26" r="2.5" fill="#667eea"/>
+                    <path d="M 20 36 Q 30 42 40 36" stroke="#667eea" stroke-width="2" fill="none" stroke-linecap="round"/>
+                    <circle cx="30" cy="16" r="5" fill="#667eea" opacity="0.3"/>
+                </svg>
+            </div>
+            <div class="agent-message">
+                <p class="agent-text" id="agentText">
+                    Welcome! I'm your Hikari Agent. Let's get started on optimizing your health. 
+                    <strong>Please complete each assessment below</strong> by clicking on them. I'll analyze your responses 
+                    and provide personalized recommendations to help you thrive!
+                </p>
+            </div>
+        </div>
+
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-bar-header">
+                <h3>Your Progress</h3>
+            </div>
+            <div class="status-bar-items">
+                <a href="agent/agent.html?type=sleep" class="status-item" id="sleepStatus">
+                    <div class="status-icon">🌙</div>
+                    <div class="status-info">
+                        <span class="status-title">Sleep Quality</span>
+                        <span class="status-text">Not completed</span>
+                    </div>
+                    <div class="status-check">
+                        <svg class="check-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                            <path d="M7 12L10.5 15.5L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </a>
+
+                <a href="agent/agent.html?type=metabolic" class="status-item" id="metabolicStatus">
+                    <div class="status-icon">⚡</div>
+                    <div class="status-info">
+                        <span class="status-title">Metabolic Flexibility</span>
+                        <span class="status-text">Not completed</span>
+                    </div>
+                    <div class="status-check">
+                        <svg class="check-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                            <path d="M7 12L10.5 15.5L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="assessments">
+            <a href="agent/agent.html?type=sleep" class="assessment-card">
+                <div class="card-icon">🌙</div>
+                <h2 class="card-title">Sleep Quality</h2>
+                <p class="card-description">
+                    Assess your sleep hygiene and discover personalized recommendations for better rest and recovery.
+                </p>
+                <span class="card-button">Start Sleep Assessment →</span>
+            </a>
+
+            <a href="agent/agent.html?type=metabolic" class="assessment-card">
+                <div class="card-icon">⚡</div>
+                <h2 class="card-title">Metabolic Flexibility</h2>
+                <p class="card-description">
+                    Evaluate your body's ability to switch between fuel sources for optimal energy and longevity.
+                </p>
+                <span class="card-button">Start Metabolic Assessment →</span>
+            </a>
+
+            <!-- 🆕 NEW DASHBOARD CARD -->
+            <a href="dashboard/dashboard.html" class="assessment-card dashboard-card">
+                <div class="card-icon">📊</div>
+                <h2 class="card-title">My Dashboard</h2>
+                <p class="card-description">
+                    View your progress, metrics, daily actions, and personalized AI insights all in one place.
+                </p>
+                <span class="card-button">Open Dashboard →</span>
+            </a>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

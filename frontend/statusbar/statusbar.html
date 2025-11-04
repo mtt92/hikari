@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Status Bar - Hikari Agent</title>
+    <link rel="stylesheet" href="statusbar.css">
+</head>
+<body>
+    <div class="statusbar-container">
+        <div class="statusbar-header">
+            <h2>Assessment Status</h2>
+        </div>
+        <div class="statusbar-content">
+            <a href="../agent/agent.html?type=sleep" class="status-item" id="sleepStatus">
+                <div class="status-icon">🌙</div>
+                <div class="status-info">
+                    <h3>Sleep Quality</h3>
+                    <p class="status-text">Not completed</p>
+                </div>
+                <div class="status-check">
+                    <svg class="check-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <path d="M7 12L10.5 15.5L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </a>
+
+            <a href="../agent/agent.html?type=metabolic" class="status-item" id="metabolicStatus">
+                <div class="status-icon">⚡</div>
+                <div class="status-info">
+                    <h3>Metabolic Flexibility</h3>
+                    <p class="status-text">Not completed</p>
+                </div>
+                <div class="status-check">
+                    <svg class="check-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <path d="M7 12L10.5 15.5L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </a>
+        </div>
+        <div class="statusbar-footer">
+            <a href="../index.html" class="home-button">← Back to Home</a>
+        </div>
+    </div>
+
+    <script src="statusbar.js"></script>
+</body>
+</html>
+
